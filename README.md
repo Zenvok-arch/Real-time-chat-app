@@ -6,7 +6,7 @@ even pushing to Git 💀).
 At the start, I honestly forgot how backend works --- especially with
 GraphQL. I installed GraphQL without knowing anything in my project haha
 , I was like *"huh?? How do I use this"*. So I went back, watched a
-GraphQL tutorial, and slowly started understanding things again.
+GraphQL tutorial [Link](https://youtube.com/playlist?list=PL4cUxeGkcC9gUxtblNUahcsg0WLxmrK_y&si=q622AlcePOQUJlCz), and slowly started understanding things again.
 
 As a frontend developer (still learning and improving), backend always
 felt tough to me... but honestly, it's not that hard once you start
